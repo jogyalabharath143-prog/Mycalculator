@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-top: 50px;
+            background-color: lightgray;
+        }
+        button{
+            width: 50px;
+            height: 50px;
+            font-size: 20px;
+            background-color: lightblue;
+            color: whitesmoke;
+            /* margin: 5px; */
+            border-radius: 10px;
+            /* display: flex; */
+            cursor: pointer;
+            /* justify-content: center; */
+            /* align-items: center;
+            background-color: lightgray; */
+            /* display: inline-block;
+            display: center;
+            display: table-column; */
+
+            
+        }
+
+        #keys{
+            display: grid;
+           grid-template-columns: repeat(4, 1fr);
+        grid-gap: 10px;
+            width: 220px;
+            margin-top: 10px;
+            align-items: center;
+            justify-content: center;
+            grid-column-start: auto;
+            grid-column-end: auto;
+        }
+
+
+        input{
+            width: 230px;
+            height: 50px;
+            font-size: 20px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            text-align: right;
+            margin-top: 10px;
+            padding: 5px;
+
+        }
+#myheading{
+    color: goldenrod;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px gray;
+}
+
+#main{
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    justify-content: center;
+    align-items: center;
+}
+
+            
+    </style>
+</head>
+<div id="main">
+<h1 id="myheading">My Calculator</h1>
+<body>
+    
+        <div>
+            <input type="text" id="text" readonly />
+        </div>
+        <div id="keys">
+        <!-- <h1 id="text1" class="heading">Hi</h1> -->
+        <button id="key1" class="operator" >+</button>
+        <button id="key2" class="operator" >-</button>
+        <button id="key3" class="operator" >*</button>
+        <button id="key4" class="operator" >/</button>
+        <button id="key5" class="operator" >1</button>
+        <button id="key6" class="operator" >2</button>
+        <button id="key7" class="operator" >3</button>
+        <button id="key8" class="operator" >4</button>
+        <button id="key9" class="operator" >5</button>
+        <button id="key10" class="operator" >6</button>
+        <button id="key11" class="operator" >7</button>
+        <button id="key12" class="operator" >8</button>
+        <button id="key13" class="operator" >9</button>
+        <button id="key14" class="operator" >0</button>
+        <button id="key15" class="operator1" >=</button>
+        <button id="key16" class="operator2" >C</button>
+    </div>
+    </div>
+</body>
+<script>
+
+let operator = document.querySelector('#key1');
+let text = document.querySelector('#text');
+ operator.addEventListener('click', function(){
+    text.value += key1.innerText;
+    
+ })
+
+    let operatora = document.querySelector('#key2');
+    operatora.addEventListener('click', function(){
+       text.value += key2.innerText;
+    })
+
+    let operatorb = document.querySelector('#key3');
+    operatorb.addEventListener('click', function(){
+       text.value += key3.innerText;
+    })
+    let operatorc = document.querySelector('#key4');
+    operatorc.addEventListener('click', function(){
+       text.value += key4.innerText;
+    })
+
+    let operatord = document.querySelector('#key5');
+    operatord.addEventListener('click', function(){
+         text.value += key5.innerText;
+     })
+        let operatore = document.querySelector('#key6');
+        operatore.addEventListener('click', function(){
+           text.value += key6.innerText;
+        })
+
+        let operatorf = document.querySelector('#key7');
+
+
+        operatorf.addEventListener('click', function(){
+           text.value += key7.innerText;
+        })
+        let operatorg = document.querySelector('#key8');
+        operatorg.addEventListener('click', function(){
+           text.value += key8.innerText;
+        })
+
+        let operatorh = document.querySelector('#key9');
+        operatorh.addEventListener('click', function(){
+              text.value += key9.innerText;
+          })
+
+
+            let operatori = document.querySelector('#key10');
+            operatori.addEventListener('click', function(){
+               text.value += key10.innerText;
+            })
+            let operatorj = document.querySelector('#key11');
+            operatorj.addEventListener('click', function(){
+               text.value += key11.innerText;
+            })
+            let operatork = document.querySelector('#key12');
+            operatork.addEventListener('click', function(){
+               text.value += key12.innerText;
+            })
+            let operatorl = document.querySelector('#key13');
+            operatorl.addEventListener('click', function(){
+               text.value += key13.innerText;
+            })
+            let operatorm = document.querySelector('#key14');
+            operatorm.addEventListener('click', function(){
+                text.value += key14.innerText;
+                })
+
+    let operator1 = document.querySelector('.operator1');
+    operator1.addEventListener('click', function(){
+       try {
+           text.value = eval(text.value);
+         } catch (e) {
+              text.value = "Error";
+            }})
+
+    let operator2 = document.querySelector('.operator2');   
+    operator2.addEventListener('click', function(){
+       text.value = "";
+    })
+
+
+
+
+// let inputField = document.querySelector('input')
+
+</script>
+</html>
